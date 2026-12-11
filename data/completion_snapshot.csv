@@ -1,0 +1,11 @@
+iso3,country,year,sex,completion_rate_pct,source_id
+IND,India,2024,female,88.3,IND-2026
+IND,India,2024,male,86.3,IND-2026
+BGD,Bangladesh,2024,female,84.7,WDI-F
+BGD,Bangladesh,2024,male,63.9,WDI-M
+PAK,Pakistan,2024,female,54.5,PAK-2026
+PAK,Pakistan,2024,male,57.0,PAK-2026
+NPL,Nepal,2025,female,101.0,NPL-2026
+NPL,Nepal,2025,male,95.3,NPL-2026
+LKA,Sri Lanka,2023,female,92.9,LKA-2026
+LKA,Sri Lanka,2023,male,91.0,LKA-2026
